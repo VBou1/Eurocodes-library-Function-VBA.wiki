@@ -1,0 +1,1 @@
+La page ci-dessous sert de brouillon, d'essais de fonctionnalités pour la création des pages sur le wiki afin de ne pas éditer de trop nombreuses fois les pages pour seulement de la mise en page et ainsi rendre moins compréhensible la lecture des historiques de modification.
