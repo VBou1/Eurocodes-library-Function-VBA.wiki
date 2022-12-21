@@ -11,3 +11,5 @@ Cette bibliothèque de fonction est donc résolument orientée dans le sens des 
 
 === Description du contenu du projet ===
 Le projet consiste en une série de fichiers Excel avec l’extension .xlam Ces fichiers .xlam sont des extensions pour Excel, ils contiennent un certain nombre de fonctions personnalisées qui viennent s'ajouter dans Excel à chaque démarrage du logiciel.
+
+Classiquement, Les fichiers se terminants par ".xlam" sont des fichiers d'extensions de Excel ils doivent être ajoutés dans le dossier "C:\Users\[Nom]\AppData\Roaming\Microsoft\AddIns" puis activés dans Excel Onglet "Développeur", sous menu "Compléments", bouton "Compléments Excel".
