@@ -7,9 +7,12 @@ L’objectif de tout ceci est de permettre de s’affranchir des calculs dit « 
 
 Les fonctions ont été développées dans le but de faciliter leurs utilisations, même en dehors d’une feuille de calcul élaborée. Elles sont bien entendu utilisables pour la création de feuilles de calculs aux Eurocodes plus complexes mais doivent pouvoir être utilisées plus ponctuellement, soit seules, soit pour créer une procédure de calcul éphémère destinée à résoudre un problème ponctuel. Un grand nombre de paramètres sont donc optionnels, ils prennent les valeurs par défaut d’une situation courante. Ainsi, pour l’exemple, le seul argument obligatoire pour le calcul de la résistance en cisaillement d’un boulon est son diamètre ! (Voir EC3-1-8.xlam) Les autres arguments prennent une valeur par défaut courante telle la considération du plan de cisaillement passant par le filetage.
 
+
 Cette bibliothèque de fonction est donc résolument orientée dans le sens des utilisateurs, utilisant quotidiennement et de façon pratique les Eurocodes et leurs fonctions. Il ne serait pas souhaitable d’imposer la demande de trop nombreux paramètres qui sont d’ordinaires pris par « réflexe ». Cela rendrait moins pratique l’utilisation de ces fonctions et conduirait à faire le calcul manuellement étant devenu plus rapide. Toutefois, dans le cadre de développement d’une feuille de calcul plus complète, ces fonctions disposent tout de même d’options de calcul suffisamment fournies pour être utilisables de façon complète.
 
 === Description du contenu du projet ===
 Le projet consiste en une série de fichiers Excel avec l’extension .xlam Ces fichiers .xlam sont des extensions pour Excel, ils contiennent un certain nombre de fonctions personnalisées qui viennent s'ajouter dans Excel à chaque démarrage du logiciel.
 
 Classiquement, Les fichiers se terminants par ".xlam" sont des fichiers d'extensions de Excel ils doivent être ajoutés dans le dossier "C:\Users\[Nom]\AppData\Roaming\Microsoft\AddIns" puis activés dans Excel Onglet "Développeur", sous menu "Compléments", bouton "Compléments Excel".
+
+<img src="https://user-images.githubusercontent.com/120569064/208924237-6467d43b-d903-4c77-aada-8c7c8ddcad04.JPG" width=50% height=50%>
