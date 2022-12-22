@@ -10,3 +10,4 @@ Module contenant des procédures qui n’ont normalement jamais besoin d’être
 
 ## Module Résistances
 * [Fonction Nplrd](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-Nplrd)
+* [Fonction Nurd](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-Nurd)
