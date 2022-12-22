@@ -3,3 +3,4 @@ La page ci-dessous sert de brouillon, d'essais de fonctionnalités pour la créa
 A ajouter :
 * Page pour chaque fichier .xlam, décrire ce qu'il contient en général et faire une liste des fonctions que chaque fichier contient (avec lien renvoyant vers la fonction)
 * Page pour chaque fonction, ses dépendances, dans quel fichier la fonction est contenue, ses vérifications de validation effectuées.
+* Page d'accueil : ajouter liste des fonctions (avec lien vers la page)
