@@ -1,4 +1,4 @@
-Le fichier Fonction.xlam contient 3 Modules. Pour l'ajout de ce fichier comme complément Excel voir [la page d'accueil](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki). 
+Le fichier Fonctions EC3.xlam contient 3 Modules. Pour l'ajout de ce fichier comme complément Excel voir [la page d'accueil](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki). 
 
 La liste des fonctions contenue dans ce fichier est listée par module ci-dessous.
 
