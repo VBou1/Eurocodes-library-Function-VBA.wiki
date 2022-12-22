@@ -47,4 +47,4 @@ Lorsque des arguments sont marqués [Optionnel], ceux-ci ne sont pas obligatoire
 Il existe trois fichiers d'extensions dans ce projet
 * Base de donnees sections.xlam
 * [Fonctions EC3.xlam](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fichier-Fonctions-EC3.xlam)
-* Fonctions EC3-1-8.xlam
+* [Fonctions EC3-1-8.xlam](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fichier-Fonctions-EC3_1_8.xlam)
