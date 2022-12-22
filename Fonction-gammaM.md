@@ -34,6 +34,9 @@ Aucun appel de fonction.
 | =gammaM("m3";"EN") | 1,25 | Valeur issue des valeurs recommandées hors Annexes Nationales (NA) |
 | =gammaM("m9";"EN") | #VALEUR ! | Erreur de syntaxe d’un paramètre |
 
+## Ou trouver la fonction
+La fonction se trouve dans le fichier Fonctions EC3.xlam, module ConstantValues_Gamma.
+
 # Validation de la fonction
 | Formule          | Résultat | Résultat attendu | Paramètres utilisés |                |
 |------------------|----------|------------------|---------------------|----------------|
