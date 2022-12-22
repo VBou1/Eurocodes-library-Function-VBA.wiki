@@ -9,7 +9,14 @@ A correspond à la section utilisée pour le calcul
 
 | Arguments possibles      | Unité attendue |
 |--------------------------|----------------|
-| Toute valeur &#8805; 0   | [MPa]          |
+| Toute valeur &#8805; 0   | [mm&#178;]     |
+
+## Arguments fy de type Double
+fy correspond à la limite d’élasticité prise pour le calcul
+
+| Arguments possibles      | Unité attendue |
+|--------------------------|----------------|
+| Toute valeur &#8805; 0   | [MPa]     |
 
 ## Arguments Norme de type String [Optionnel] par défaut [NF]
 | Arguments possibles (respecter la casse) | Signification                                                                                  |
