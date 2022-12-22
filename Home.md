@@ -42,3 +42,9 @@ Pour les calculs internes aux fonctions, les unités utilisées sont, sauf spéc
 La liste des arguments possibles est présente dans des tableaux pour chaque fonction ainsi que leur signification associée. Toute valeur non listée devrait renvoyer une erreur, il appartient tout de même à l’utilisateur de vérifier que les arguments fournis sont corrects.
 
 Lorsque des arguments sont marqués [Optionnel], ceux-ci ne sont pas obligatoires. Il est possible de ne pas remplir, ou ne pas fournir de valeur à ces arguments. En revanche, une valeur par défaut lui est attribuée. Ces valeurs sont données dans les tableaux des arguments.
+
+## Fichiers d'extension .xlam
+Il existe trois fichiers d'extensions dans ce projet
+* Base de donnees sections.xlam
+* [Fonctions EC3.xlam](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-EC3.xlam)
+* Fonctions EC3-1-8.xlam
