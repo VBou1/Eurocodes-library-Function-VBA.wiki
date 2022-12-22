@@ -1,4 +1,4 @@
-La fonction « fub » renvoie la résistance ultime à la traction d’une classe de boulon SB.
+La fonction « fub » renvoie la résistance ultime à la traction en [MPa] d’une classe de boulon SB.
 
 # Ecriture de la fonction
 ```ruby
