@@ -35,7 +35,7 @@ Aucun appel de fonction.
 | =gammaM("m9";"EN") | #VALEUR ! | Erreur de syntaxe d’un paramètre |
 
 ## Ou trouver la fonction
-La fonction se trouve dans le fichier Fonctions EC3.xlam, module ConstantValues_Gamma.
+La fonction se trouve dans le fichier [Fonction EC3.xlam](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-EC3.xlam), module ConstantValues_Gamma.
 
 # Validation de la fonction
 | Formule          | Résultat | Résultat attendu | Paramètres utilisés |                |
