@@ -34,7 +34,7 @@ Anet correspond à la section utilisée pour le calcul
 | =Nurd(-50;430)    | #VALEUR! | Refus des valeurs négatives                                |   |
 
 ## Ou trouver la fonction
-La fonction se trouve dans le fichier [Fonction EC3.xlam](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-EC3.xlam), module Résistances.
+La fonction se trouve dans le fichier [Fonction EC3.xlam](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fichier-Fonctions-EC3.xlam), module Résistances.
 
 # Validation de la fonction
 Calcul réalisé : $$N_{u,Rd}=\frac{0.9A_{net}f_{u}}{\gamma_{M2}}$$
