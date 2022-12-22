@@ -5,6 +5,7 @@ Le fichier Fonctions EC3-1-8.xlam contient plusieurs modules. Pour l'ajout de ce
 La liste des fonctions contenue dans ce fichier est listée par module ci-dessous.
 
 ## Module Boulons
+* [Fonction Fub](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-Fub)
 
 ## Module CisaillementBloc
 
