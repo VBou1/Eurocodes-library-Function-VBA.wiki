@@ -20,3 +20,25 @@ Classiquement, Les fichiers se terminants par ".xlam" sont des fichiers d'extens
      alt="Activation des fichiers .xlam"
      width=80% height=80%>
 </p>
+
+## Unités utilisées
+Pour les arguments d’entrée et de sortie des fonctions, les unités utilisées sont :
+* daN
+* daN/m
+* daN/m²
+* daNm
+* mm
+* MPa (N/mm²)
+
+Pour les calculs internes aux fonctions, les unités utilisées sont, sauf spécification contraire :
+* N
+* N/mm
+* N/mm²
+* Nmm
+* mm
+* MPa (N/mm²)
+
+## Arguments des fonctions
+La liste des arguments possibles est présente dans des tableaux pour chaque fonction ainsi que leur signification associée. Toute valeur non listée devrait renvoyer une erreur, il appartient tout de même à l’utilisateur de vérifier que les arguments fournis sont corrects.
+
+Lorsque des arguments sont marqués [Optionnel], ceux-ci ne sont pas obligatoires. Il est possible de ne pas remplir, ou ne pas fournir de valeur à ces arguments. En revanche, une valeur par défaut lui est attribuée. Ces valeurs sont données dans les tableaux des arguments.
