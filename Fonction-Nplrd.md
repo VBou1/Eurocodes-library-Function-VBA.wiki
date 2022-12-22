@@ -38,7 +38,7 @@ fy correspond à la limite d’élasticité prise pour le calcul
 
 
 ## Ou trouver la fonction
-La fonction se trouve dans le fichier [Fonction EC3.xlam](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-EC3.xlam), module Résistances.
+La fonction se trouve dans le fichier [Fonction EC3.xlam](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fichier-Fonctions-EC3.xlam), module Résistances.
 
 # Validation de la fonction
 La vérification ici est une multiplication de deux termes en [mm&#178;] et [MPa] puis d’une division par 10 afin d’obtenir des [daN]
