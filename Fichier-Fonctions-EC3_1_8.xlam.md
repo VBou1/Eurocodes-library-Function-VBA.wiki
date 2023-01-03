@@ -7,6 +7,7 @@ La liste des fonctions contenue dans ce fichier est listée par module ci-dessou
 ## Module Boulons
 * [Fonction Fub](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-Fub)
 * [Fonction FvrdBoulon](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-FvrdBoulon)
+* [Fonction FtrdBoulon](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-FtrdBoulon)
 
 ## Module CisaillementBloc
 
