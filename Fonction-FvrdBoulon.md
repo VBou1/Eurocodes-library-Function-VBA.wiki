@@ -40,7 +40,7 @@ Par défaut = "FAUX"
 | FALSE               | Pas de réduction appliquée à la résistance des boulons.                                                                                                                                                                                                           |
 
 ## Argument Fourrure de type Double [Optionnel]
-L’argument Fourrure attend de recevoir l’épaisseur t<div>p</div> en [mm] de la fourrure ou cale de calcul utilisée. La définition de l’épaisseur de la fourrure est conforme à l’eurocode, notamment le §3.6.1 (13) de l’EN1993-1-8 (2005)
+L’argument Fourrure attend de recevoir l’épaisseur t<sub>p</sub> en [mm] de la fourrure ou cale de calcul utilisée. La définition de l’épaisseur de la fourrure est conforme à l’eurocode, notamment le §3.6.1 (13) de l’EN1993-1-8 (2005)
 
 Par défaut = 0
 | Arguments possibles | Signification                                                                                                                                                                                                            |
@@ -84,7 +84,7 @@ Par défaut = "VRAI"
 La fonction se trouve dans le fichier [Fonctions EC3-1-8.xlam](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fichier-Fonctions-EC3_1_8.xlam), module Boulons.
 
 # Validation de la fonction
-Les valeurs des résistances F<div>v,Rd</div> sont comparées avec celles fournies par le logiciel « Boulons – Capacités nominales » en Version 2015.720.1.0 du CTICM téléchargeable sur le site.
+Les valeurs des résistances F<sub>v,Rd</sub> sont comparées avec celles fournies par le logiciel « Boulons – Capacités nominales » en Version 2015.720.1.0 du CTICM téléchargeable sur le site.
 
 ## Vérification 01
 Tous les arguments Optionnels sont laissés par défaut, tous les diamètres de boulons sont testés et un diamètre non existant est testé.
