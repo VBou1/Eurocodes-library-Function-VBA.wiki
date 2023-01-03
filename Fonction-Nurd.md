@@ -11,7 +11,8 @@ Anet correspond à la section utilisée pour le calcul
 |--------------------------|----------------|
 | Toute valeur &#8805; 0   | [mm&#178;]     |
 
-## fu correspond à la résistance ultime à la traction
+## Argument fu de type Double
+fu correspond à la résistance ultime à la traction
 
 | Arguments possibles      | Unité attendue |
 |--------------------------|----------------|
