@@ -46,8 +46,8 @@ f<sub>y</sub> correspond à la limite d'élasticité
 ## Exemple de fonctionnement
 Rappel : tous les résultats sont en [daN], voir la partie « unités »
 
-* Section A<sub>nv</sub> = 148 mm²
-* Section A<sub>nt</sub> = 444 mm²
+* Section A<sub>nv</sub> = 444 mm²
+* Section A<sub>nt</sub> = 148 mm²
 
 Tôle en S235 de petite épaisseur. On aura donc :
 * f<sub>y</sub> = 235 MPa
