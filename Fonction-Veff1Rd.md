@@ -47,7 +47,7 @@ f<sub>y</sub> correspond à la limite d'élasticité
 Rappel : tous les résultats sont en [daN], voir la partie « unités »
 
 * Section A<sub>nv</sub> = 296 mm²
-* Section A<sub>nt</sub> = 562 mm²
+* Section A<sub>nt</sub> = 592 mm²
 
 Tôle en S235 de petite épaisseur. On aura donc :
 * f<sub>y</sub> = 235 MPa
@@ -76,7 +76,7 @@ Vérification des erreurs.
 
 
 ## Vérification 02
-Les valeurs des résistances V<sub>eff,2,Rd</sub> sont comparées avec des calculs manuels présentés ci-après :
+Les valeurs des résistances V<sub>eff,1,Rd</sub> sont comparées avec des calculs manuels présentés ci-après :
 
 | Formule                   | Résultat    | Résultat attendu |
 |---------------------------|-------------|------------------|
