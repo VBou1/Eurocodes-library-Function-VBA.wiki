@@ -68,28 +68,79 @@ Le calcul de k<sub>1</sub> n’est pas valide, ce dernier renvoi une erreur
 Function FbRd(d As Double, d0 As Double, t As Double, fu As Double, Optional e1 As Double = 0, Optional p1 As Double = 0, Optional e2 As Double = 0, Optional p2 As Double = 0, Optional fub As Double = 800, Optional kb As Double = 1, Optional Norme As String = "NF") As Variant
 ```
 
-## Argument Mx de type Integer
-Mx correspond au diamètre du boulon
+## Argument d de type Double
+d correspond au diamètre du boulon utilisé
 
-| Arguments possibles  | Signification          |
-|----------------------|------------------------|
-| 12                   | Boulon de diamètre M12 |
-| 14                   | Boulon de diamètre M14 |
-| 16                   | Boulon de diamètre M16 |
-| 18                   | Boulon de diamètre M18 |
-| 20                   | Boulon de diamètre M20 |
-| 22                   | Boulon de diamètre M22 |
-| 24                   | Boulon de diamètre M24 |
-| 27                   | Boulon de diamètre M27 |
-| 30                   | Boulon de diamètre M30 |
+| Argument possibles | Unité attendue |
+|--------------------|----------------|
+| Toute valeur ≥ 0   | [mm]           |
 
-## Argument Classe de type String [Optionnel]
-Représente la classe du boulon. Par défaut = "8.8"
+## Argument d0 de type Double
+d<sub>0</sub> correspond au diamètre de perçage des boulons
 
-| Arguments possibles | Signification         |
-|---------------------|-----------------------|
-| 8.8                 | Boulon de classe 8.8  |
-| 10.9                | Boulon de classe 10.9 |
+| Argument possibles | Unité attendue |
+|--------------------|----------------|
+| Toute valeur ≥ 0   | [mm]           |
+
+## Argument t de type Double
+t correspond à l'épaisseur de la tôle
+
+| Argument possibles | Unité attendue |
+|--------------------|----------------|
+| Toute valeur ≥ 0   | [mm]           |
+
+## Argument fu de type Double
+f<sub>u</sub> correspond à la résistance ultime à la traction
+
+| Arguments possibles | Unité attendue |
+|---------------------|----------------|
+| Toute valeur > 0    | [MPa]          |
+
+## Argument e1 de type Double [Optionnel] par défaut [0]
+e<sub>1</sub> correspond à la pince dans le sens de l’effort
+
+| Argument possibles | Unité attendue | Signification                                             |
+|--------------------|----------------|-----------------------------------------------------------|
+| 0                  | -              | Les calculs contenant e1 sont ignorés, non pris en compte |
+| Toute valeur > 0   | [mm]           |                                                           |
+
+## Argument p1 de type Double [Optionnel] par défaut [0]
+p<sub>1</sub> correspond à l'entraxe des boulons dans le sens de l'effort
+
+| Argument possibles | Unité attendue | Signification                                             |
+|--------------------|----------------|-----------------------------------------------------------|
+| 0                  | -              | Les calculs contenant p1 sont ignorés, non pris en compte |
+| Toute valeur > 0   | [mm]           |                                                           |
+
+## Argument e2 de type Double [Optionnel] par défaut [0]
+e<sub>2</sub> correspond à la pince dans le sens transversal à l'effort
+
+| Argument possibles | Unité attendue | Signification                                             |
+|--------------------|----------------|-----------------------------------------------------------|
+| 0                  | -              | Les calculs contenant e2 sont ignorés, non pris en compte |
+| Toute valeur > 0   | [mm]           |                                                           |
+
+## Argument p2 de type Double [Optionnel] par défaut [0]
+p<sub>2</sub> correspond à l'entraxe des boulons dans le sens transversal de l'effort
+
+| Argument possibles | Unité attendue | Signification                                             |
+|--------------------|----------------|-----------------------------------------------------------|
+| 0                  | -              | Les calculs contenant p2 sont ignorés, non pris en compte |
+| Toute valeur > 0   | [mm]           |                                                           |
+
+## Argument fub de type Double [Optionnel] par défaut [800]
+f<sub>ub</sub> correspond à la résistance ultime à la traction des boulons
+
+| Arguments possibles | Unité attendue |
+|---------------------|----------------|
+| Toute valeur ≥ 0    | [MPa]          |
+
+## Argument kb de type Double [Optionnel] par défaut [1]
+k<sub>b</sub> correspond à un facteur de réduction applicable à la résistance en pression diamétrale. Utilisable notamment pour la réduction de résistance des trous oblongs ou trous surdimensionnés
+
+| Arguments possibles | Unité attendue |
+|---------------------|----------------|
+| Toute valeur ≥ 0    | [MPa]          |
 
 ## Argument Norme de type String [Optionnel] par défaut [NF]
 | Arguments possibles (respecter la casse) | Signification                                                                                  |
@@ -99,41 +150,139 @@ Représente la classe du boulon. Par défaut = "8.8"
 
 ## Appel de fonctions externes
 * [Fonction gammaM](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-gammaM)
-* [Fonction Fub](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-Fub)
+
 
 ## Exemple de fonctionnement
-| Formule                    | Résultat | Commentaire                                                                                                                                                                                      |
-|----------------------------|----------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| =FtrdBoulon(12)            | 4855.68  | Utilisation la plus simple possible. Il n'est fourni que le premier argument (diamètre 12). La résistance est donnée avec les paramètres par défauts. Nous avons donc un boulon de classe [8.8]. |
-| =FtrdBoulon(12;"10.9") | 6069.6   | Utilisation en précisant une classe de boulon différente de celle par défaut. On utilise ici la classe [10.9]                                                                                    |
+### Exemple 1
+Rappel : tous les résultats sont en [daN], voir la partie « unités »
+
+* d = 12 mm (diamètre du boulon)
+* d<sub>0</sub> = 13 mm (diamètre de perçage)
+* t = 8 mm (Epaisseur de matériaux)
+* f<sub>u</sub> = 360 MPa
+* e<sub>1</sub> = 25 mm
+* e<sub>2</sub> = 30 mm
+* p<sub>2</sub> = 50 mm
+* f<sub>ub</sub> = 800 MPa (Par défaut)
+* k<sub>b</sub> = 1 (par défaut)
+
+| Formule                      | Résultat |
+|------------------------------|----------|
+| =FbRd(12;13;8;360;25;;30;50) | 4431     |
+
+### Exemple 2
+Les valeurs des résistances F<sub>b,Rd</sub> sont comparées avec des calculs manuels présentés ci-après :
+* d = 12 mm (diamètre du boulon)
+* d<sub>0</sub> = 13 mm (diamètre de perçage)
+* t = 8 mm (Epaisseur de matériaux)
+* f<sub>u</sub> = 360 MPa
+* e<sub>1</sub> = 25 mm
+* p<sub>1</sub> = 45 mm
+* e<sub>2</sub> = 25 mm
+* f<sub>ub</sub> = 800 MPa (Par défaut)
+* k<sub>b</sub> = 1 (par défaut)
+
+Dans ce cas, il est fourni une valeur e<sub>1</sub> et p<sub>1</sub> en même temps. En théorie cela ne peut avoir lieu car dans le sens de l’effort, soit il n’y a rien et l’on se trouve dans le cas de « rive », soit un boulon est présent en plus et l’on se trouve dans le cas « intérieur ». Dans un cas comme celui-ci, la fonction va faire un calcul « enveloppe » et prendre le minimum de α<sub>d</sub> dans les calculs, rive ou intermédiaire.
+De plus, seul e<sub>2</sub> est entré sans p<sub>2</sub>. Le terme p<sub>2</sub> est donc ignoré dans le calcul de rive de k<sub>1</sub>.
+
+| Formule                     | Résultat |
+|-----------------------------|----------|
+| =FbRd(12;13;8;360;25;45;25) | 4431     |
 
 
 ## Ou trouver la fonction
-La fonction se trouve dans le fichier [Fonctions EC3-1-8.xlam](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fichier-Fonctions-EC3_1_8.xlam), module Boulons.
+La fonction se trouve dans le fichier [Fonctions EC3-1-8.xlam](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fichier-Fonctions-EC3_1_8.xlam), module PressionDiametrale.
 
 # Validation de la fonction
-Les valeurs des résistances F<sub>t,Rd</sub> sont comparées avec celles fournies par le logiciel « Boulons – Capacités nominales » en Version 2015.720.1.0 du CTICM téléchargeable sur le site.
 
 ## Vérification 01
-Vérification des erreurs.
-| Formule            | Résultat | résultat attendu | Commentaire        |
-|--------------------|----------|------------------|--------------------|
-| =FtrdBoulon(az)    | #VALUE!  | Conforme         | Argument incorrect |
-| =FtrdBoulon(12;az) | #VALUE!  | Conforme         | Argument incorrect |
-| =FtrdBoulon(13)    | #VALUE!  | Conforme         | Argument incorrect |
 
+Vérification des erreurs.
+
+| Formule                            | Résultat | Résultat attendu | Commentaire                                                                       |
+|------------------------------------|----------|------------------|-----------------------------------------------------------------------------------|
+| =FbRd(-1;13;8;360;25;50;25;50)     | #VALUE!  | Conforme         | Argument incorrect                                                                |
+| =FbRd(12;0;8;360;25;50;25;50)      | #VALUE!  | Conforme         | Argument incorrect                                                                |
+| =FbRd(12;13;-1;360;25;50;25;50)    | #VALUE!  | Conforme         | Argument incorrect                                                                |
+| =FbRd(12;13;8;0;25;50;25;50)       | #VALUE!  | Conforme         | Argument incorrect                                                                |
+| =FbRd(12;13;8;360;-1;50;25;50)     | #VALUE!  | Conforme         | Argument incorrect                                                                |
+| =FbRd(12;13;8;360;25;-1;25;50)     | #VALUE!  | Conforme         | Argument incorrect                                                                |
+| =FbRd(12;13;8;360;;;25;50)         | #VALUE!  | Conforme         | Argument manquant e1 ET p1 absent. Il faut au moins l'un des deux pour le calcul. |
+| =FbRd(12;13;8;360;25;50;-1;50)     | #VALUE!  | Conforme         | Argument incorrect                                                                |
+| =FbRd(12;13;8;360;25;50;25;-1)     | #VALUE!  | Conforme         | Argument incorrect                                                                |
+| =FbRd(12;13;8;360;25;50)           | #VALUE!  | Conforme         | Argument manquant e2 ET p2 absent. Il faut au moins l'un des deux pour le calcul. |
+| =FbRd(12;13;8;360;25;50;25;50;-1)  | #VALUE!  | Conforme         | Argument incorrect                                                                |
+| =FbRd(12;13;8;360;25;50;25;50;;-1) | #VALUE!  | Conforme         | Argument incorrect                                                                |
+| =FbRd(12;13;8;360;25;50;25;50;;-1) | #VALUE!  | Conforme         | Argument incorrect                                                                |
 
 ## Vérification 02
+
+Les valeurs des résistances F<sub>b,Rd</sub> sont comparées avec des calculs manuels présentés ci-après :
+* d = 12 mm (diamètre du boulon)
+* d<sub>0</sub> = 13 mm (diamètre de perçage)
+* t = 8 mm (Epaisseur de matériaux)
+* f<sub>u</sub> = 360 MPa
+* e<sub>1</sub> = 25 mm
+* e<sub>2</sub> = 30 mm
+* p<sub>2</sub> = 50 mm
+* f<sub>ub</sub> = 800 MPa (Par défaut)
+* k<sub>b</sub> = 1 (par défaut)
+
+| Formule                      | Résultat    | Résultat attendu |
+|------------------------------|-------------|------------------|
+| =FbRd(12;13;8;360;25;;30;50) | 4430.769231 | Conforme         |
+
+## Vérification 03
+Les valeurs des résistances F<sub>b,Rd</sub> sont comparées avec des calculs manuels présentés ci-après :
+* d = 12 mm (diamètre du boulon)
+* d<sub>0</sub> = 13 mm (diamètre de perçage)
+* t = 8 mm (Epaisseur de matériaux)
+* f<sub>u</sub> = 360 MPa
+* e<sub>1</sub> = 25 mm
+* e<sub>2</sub> = 18 mm
+* f<sub>ub</sub> = 800 MPa (Par défaut)
+* k<sub>b</sub> = 1 (par défaut)
+
+Dans ce cas, il n’y a pas de p<sub>2</sub>. Le calcul de k<sub>1</sub> est donc « en rive » mais en ignorant la partie concernant p<sub>2</sub>.
+
+| Formule                   | Résultat | Résultat attendu |
+|---------------------------|----------|------------------|
+| =FbRd(12;13;8;360;25;;18) | 3858     | Conforme         |
+
+## Vérification 04
+Les valeurs des résistances F<sub>b,Rd</sub> sont comparées avec des calculs manuels présentés ci-après :
+
+* d = 12 mm (diamètre du boulon)
+* d<sub>0</sub> = 13 mm (diamètre de perçage)
+* t = 8 mm (Epaisseur de matériaux)
+* f<sub>u</sub> = 360 MPa
+* e<sub>1</sub> = 40 mm
+* p<sub>2</sub> = 35 mm
+* f<sub>ub</sub> = 800 MPa (Par défaut)
+* k<sub>b</sub> = 1 (par défaut)
+
 | Formule                    | Résultat | Résultat attendu |
 |----------------------------|----------|------------------|
-| =FtrdBoulon(12)            | 4855.68  | Conforme         |
-| =FtrdBoulon(14)            | 6624     | Conforme         |
-| =FtrdBoulon(16)            | 9043.2   | Conforme         |
-| =FtrdBoulon(18)            | 11059.2  | Conforme         |
-| =FtrdBoulon(20)            | 14112    | Conforme         |
-| =FtrdBoulon(22)            | 17452.8  | Conforme         |
-| =FtrdBoulon(24)            | 20332.8  | Conforme         |
-| =FtrdBoulon(27)            | 26438.4  | Conforme         |
-| =FtrdBoulon(30)            | 32313.6  | Conforme         |
-| =FtrdBoulon(12;"10.9")     | 6069.6   | Conforme         |
+| =FbRd(12;13;8;360;40;;;35) | 5721     | Conforme         |
+
+## Vérification 05
+
+Les valeurs des résistances F<sub>b,Rd</sub> sont comparées avec des calculs manuels présentés ci-après :
+* d = 12 mm (diamètre du boulon)
+* d<sub>0</sub> = 13 mm (diamètre de perçage)
+* t = 8 mm (Epaisseur de matériaux)
+* f<sub>u</sub> = 360 MPa
+* e<sub>1</sub> = 25 mm
+* p<sub>1</sub> = 45 mm
+* e<sub>2</sub> = 25 mm
+* f<sub>ub</sub> = 800 MPa (Par défaut)
+* k<sub>b</sub> = 1 (par défaut)
+
+Dans ce cas, il est fourni une valeur e<sub>1</sub> et p<sub>1</sub> en même temps. En théorie cela ne peut avoir lieu car dans le sens de l’effort, soit il n’y a rien et l’on se trouve dans le cas de « rive », soit un boulon est présent en plus et l’on se trouve dans le cas « intérieur ». Dans un cas comme celui-ci, la fonction va faire un calcul « enveloppe » et prendre le minimum de α<sub>d</sub> dans les calculs, rive ou intermédiaire.
+
+De plus, seul e<sub>2</sub> est entré sans p<sub>2</sub>. Le terme p<sub>2</sub> est donc ignoré dans le calcul de rive de k<sub>1</sub>.
+
+| Formule                     | Résultat | Résultat attendu |
+|-----------------------------|----------|------------------|
+| =FbRd(12;13;8;360;25;45;25) | 4431     | Conforme         |
 
