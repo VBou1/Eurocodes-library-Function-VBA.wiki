@@ -11,9 +11,11 @@ La liste des fonctions contenue dans ce fichier est listée par module ci-dessou
 
 ## Module CisaillementBloc
 * [Fonction Veff1Rd](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-Veff1Rd)
+* [Fonction Veff2Rd](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-Veff2Rd)
 
 ## Module LSection
 * [Fonction NurdL](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-NurdL)
+
 ## Module PressionDiametrale
 
 ## Module Descr_Fonctions
