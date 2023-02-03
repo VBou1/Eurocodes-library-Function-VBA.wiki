@@ -4,4 +4,5 @@ La liste des fonctions contenue dans ce fichier est listée par module ci-dessou
 
 ## Module BDD
 * [Fonction VerifNomSection](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-VerifNomSection)
+* [Fonction Beam](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-Beam)
 
