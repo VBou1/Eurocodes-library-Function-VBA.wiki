@@ -33,5 +33,5 @@ Function VerifNomSection(Nom As String) As String
 La fonction se trouve dans le fichier [Fonctions Base de donnees sections.xlam](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fichier-Fonctions-Base-de-donn%C3%A9es-sections.xlam), module BDD.
 
 # Validation de la fonction
-La validation de cette fonction est effectuée en même temps que la validation de la fonction "Beam". En effet, la présente fonction est appelée automatiquement par la fonction "Beam" dans le but de simplifier l'utilisation de cette dernière.
+La validation de cette fonction est effectuée en même temps que la validation de la fonction "[Beam](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-Beam)". En effet, la présente fonction est appelée automatiquement par la fonction "Beam" dans le but de simplifier l'utilisation de cette dernière.
 
