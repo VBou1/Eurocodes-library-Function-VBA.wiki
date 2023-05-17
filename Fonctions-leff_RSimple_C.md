@@ -11,8 +11,8 @@ Function leff_RSimple_C(m As Double) As Double
 
 ## Argument m de type Double
 m correspond à la distance entre l'axe du boulon et l'âme.
-| Arguments possibles | Unitée attendue |
-|---------------------|-----------------|
+| Arguments possibles | Unité attendue |
+|---------------------|----------------|
 | Toute valeur ≥ 0   | [mm]            |
 
 
