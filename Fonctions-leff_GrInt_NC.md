@@ -37,7 +37,7 @@ Function leff_GrInt_NC(m As Double, e As Double, m21 As Double, m22 As Double, S
 | Toute valeur ≥ 0   | [mm]            |
 
 ## Appel de fonctions externes
-* Fonction alpha_Te
+* [Fonction alpha_Te](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-alpha_Te)
 
 ## Exemple de fonctionnement et contrôle de la validité
 Le contrôle de validité a été effectué par contre calcul manuel 
