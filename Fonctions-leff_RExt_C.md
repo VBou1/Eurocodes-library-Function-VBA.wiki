@@ -1,4 +1,4 @@
-La fonction « leff_RSimple_C » renvoie la longueur efficace pour une section en Té suivant un mode déterminé. Les arguments à fournir sont relatifs à la partie 6.2.6.4.1 de l'EC3-1-8.  
+La fonction « leff_RExt_C » renvoie la longueur efficace pour une section en Té suivant un mode déterminé. Les arguments à fournir sont relatifs à la partie 6.2.6.4.1 de l'EC3-1-8.  
 Configuration : Une rangée extérieure, avec donc une seule semelle (sans raidisseurs).  
 Mécanisme circulaire.
 
