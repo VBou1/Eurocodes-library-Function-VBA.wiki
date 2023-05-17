@@ -1,4 +1,4 @@
-La fonction « leff_GrIntCent_NC » renvoie la longueur efficace pour une section en Té pour un groupe de boulon suivant un mode déterminé. Les arguments à fournir sont relatifs à la partie 6.2.6.4.1 de l'EC3-1-8.  
+La fonction « leff_GrCent_NC » renvoie la longueur efficace pour une section en Té pour un groupe de boulon suivant un mode déterminé. Les arguments à fournir sont relatifs à la partie 6.2.6.4.1 de l'EC3-1-8.  
 Configuration : Un groupe de boulon de rangées centrale (âme uniquement).   
 
 Mécanisme non circulaire.
