@@ -1,4 +1,4 @@
-La fonction « leff_RSimple_C » renvoie la longueur efficace pour une section en Té suivant un mode déterminé. Les arguments à fournir sont relatifs à la partie 6.2.6.4.1 de l'AC3-1-8.
+La fonction « leff_RSimple_C » renvoie la longueur efficace pour une section en Té suivant un mode déterminé. Les arguments à fournir sont relatifs à la partie 6.2.6.4.1 de l'EC3-1-8.
 Configuration : Une seule rangée isolée simple sans raidissage avec une longueur de platine matériellement fixe et définie.  
 Mécanisme circulaire.
 
