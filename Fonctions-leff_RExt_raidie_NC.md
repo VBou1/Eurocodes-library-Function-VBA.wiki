@@ -31,7 +31,7 @@ Function leff_RExt_raidie_NC(mx As Double, ex As Double, m2x As Double, e2x As D
 | Toute valeur ≥ 0   | [mm]            |
 
 ## Appel de fonctions externes
-* Fonction alpha_Te
+* [Fonction alpha_Te](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-alpha_Te)
 
 ## Exemple de fonctionnement et contrôle de la validité
 Le contrôle de validité a été effectué par contre calcul manuel 
