@@ -4,7 +4,7 @@ Eurocode : EC3-1-8 Tab. 3.4 (Essentiellement)
 
 # Ecriture de la fonction
 ```ruby
-Function FvrdBoulon(mx As Integer, Optional Classe As String = "8.8", Optional d0phi2M12M14 As Boolean = False, Optional Fourrure As Double = 0, Optional PlanCisailFiletage As Boolean = True, Optional Norme As String = "NF", Optional M10Galva As Boolean = True) As Variant
+Function FvrdBoulon(mx As Integer, Optional Classe As String = "8.8", Optional d0phi2M12M14 As Boolean = False, Optional Fourrure As Double = 0, Optional PlanCisailFiletage As Boolean = True, Optional Norme As String = "NF") As Variant
 ```
 ## Argument Mx de type Integer
 Mx correspond au diamètre du boulon
@@ -69,16 +69,6 @@ Par défaut = "VRAI"
 |----------------------------------------- |------------------------------------------------------------------------------------------------|
 | NF                                       | Prise en compte des Annexes nationales et recommandations NF.                                  |
 | EN                                       | Pas de prise en compte des annexes nationales, valeurs recommandées par défaut dans l’Eurocode.|                                                                                                                                                                                                                   
-
-## Argument M10Galva de type Boolean [Optionnel]
-Prend en compte si le boulon M10 est galvanisé ou non.
-
-Par défaut = "VRAI"
-
-| Arguments possibles | Signification                                                                                                                                                                                                                                                     |
-|---------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| VRAI                | Le boulon M10 est galvanisé, un coefficient de réduction de 0,85 doit être appliquée sur la résistance de ces derniers conformément à la référence [Métaléttech](https://metaletech.com/2022/12/19/resistance-des-boulons-ordinaires/). La réduction n’est pas appliquée aux autres diamètres de boulons. |
-| FAUX               | Pas de réduction appliquée à la résistance des boulons.                                                                                                                                                                                                           |
 
 ## Appel de fonctions externes
 * [Fonction gammaM](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-gammaM)
@@ -205,9 +195,8 @@ Ajout des sections de boulons M33 et M36, contrôles avec TB-M Version 1.1 du ct
 | =FvrdBoulon(36;;;;FAUX)  | 39086     | Conforme        |
 
 ## Vérification 08
-Ajout de la section de boulon M10, galvanisé ou non, contrôle avec TB-M Version 1.1 du cticm et calculs manuels
+Ajout de la section de boulon M10, contrôle avec TB-M Version 1.1 du cticm et calculs manuels
 | Formule                        | Résultat | Résultat attendu |
 |--------------------------------|-----------|-----------------|
-| =FvrdBoulon(10)                | 1893      | Conforme        |
-| =FvrdBoulon(10;;;;;;FAUX)      | 2227      | Conforme        |
-| =FvrdBoulon(10;;;;FAUX;;FAUX)  | 3014      | Conforme        |
+| =FvrdBoulon(10)                | 2227      | Conforme        |
+| =FvrdBoulon(10;;;;FAUX)        | 3014      | Conforme        |
