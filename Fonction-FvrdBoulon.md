@@ -26,6 +26,10 @@ Représente la classe du boulon. Par défaut = "8.8"
 
 | Arguments possibles | Signification         |
 |---------------------|-----------------------|
+| 4.6                 | Boulon de classe 4.6  |
+| 5.6                 | Boulon de classe 5.6  |
+| 5.8                 | Boulon de classe 5.8  |
+| 6.8                 | Boulon de classe 6.8  |
 | 8.8                 | Boulon de classe 8.8  |
 | 10.9                | Boulon de classe 10.9 |
 
@@ -154,15 +158,27 @@ Arguments par défaut mais test de l’utilisation de l’argument Fourrure. La 
 ## Vérification 05
 Arguments par défaut mais test de l’utilisation de l’argument PlanCisailFiletage. Le test est également l’occasion de vérifier que les données de section des boulons entrés sont correctes.
 
-| Formule | Résultat | Résultat attendu |
-|---------|----------|------------------|
-| 4339.2  | 4339     | Conforme         |
-| 5913.6  | 5914     | Conforme         |
-| 7718.4  | 7718     | Conforme         |
-| 9753.6  | 9754     | Conforme         |
-| 12057.6 | 12058    | Conforme         |
-| 14592   | 14592    | Conforme         |
-| 17356.8 | 17357    | Conforme         |
-| 21964.8 | 21965    | Conforme         |
-| 27110.4 | 27110    | Conforme         |
-| #VALUE! | #VALEUR! | Conforme         |
+| Formule                  | Résultat | Résultat attendu |
+|--------------------------|----------|------------------|
+| =FvrdBoulon(12;;;;FAUX)  | 4339     | Conforme         |
+| =FvrdBoulon(14;;;;FAUX)  | 5914     | Conforme         |
+| =FvrdBoulon(16;;;;FAUX)  | 7718     | Conforme         |
+| =FvrdBoulon(18;;;;FAUX)  | 9754     | Conforme         |
+| =FvrdBoulon(20;;;;FAUX)  | 12058    | Conforme         |
+| =FvrdBoulon(22;;;;FAUX)  | 14592    | Conforme         |
+| =FvrdBoulon(24;;;;FAUX)  | 17357    | Conforme         |
+| =FvrdBoulon(27;;;;FAUX)  | 21965    | Conforme         |
+| =FvrdBoulon(30;;;;FAUX)  | 27110    | Conforme         |
+| =FvrdBoulon(31;;;;FAUX)  | #VALEUR! | Conforme         |
+
+## Vérification 06
+Ajout d'une gamme de classe de boulon plus étendue (4.6, 4.8, 5.6, 5.8, 6.8), contrôle avec TB-M Version 1.1
+
+| Formule                | Résultat | Résultat attendu |
+|------------------------|----------|------------------|
+| =FvrdBoulon(12;"4.6")  | 1619     | Conforme         |
+| =FvrdBoulon(12;"4.8")  | 1349     | Conforme         |
+| =FvrdBoulon(12;"5.6")  | 2023     | Conforme         |
+| =FvrdBoulon(12;"5.8")  | 1686     | Conforme         |
+| =FvrdBoulon(12;"6.8")  | 2023     | Conforme         |
+
