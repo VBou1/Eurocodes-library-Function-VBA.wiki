@@ -196,7 +196,7 @@ Ajout d'une gamme de classe de boulon plus étendue (4.6, 4.8, 5.6, 5.8, 6.8), c
 | =FvrdBoulon(12;"6.8")  | 2023     | Conforme         |
 
 ## Vérification 07
-Ajout des sections de boulons M33 et M36, contrôles avec TB-M Version 1.1 du cticm et calcul manuels
+Ajout des sections de boulons M33 et M36, contrôles avec TB-M Version 1.1 du cticm et calculs manuels
 | Formule                  | Résultat | Résultat attendu |
 |--------------------------|-----------|-----------------|
 | =FvrdBoulon(33)          | 26650     | Conforme        |
@@ -205,7 +205,7 @@ Ajout des sections de boulons M33 et M36, contrôles avec TB-M Version 1.1 du ct
 | =FvrdBoulon(36;;;;FAUX)  | 39086     | Conforme        |
 
 ## Vérification 08
-Ajout de la section de boulon M10, galvanisé ou non, contrôle avec TB-M Version 1.1 du cticm
+Ajout de la section de boulon M10, galvanisé ou non, contrôle avec TB-M Version 1.1 du cticm et calculs manuels
 | Formule                        | Résultat | Résultat attendu |
 |--------------------------------|-----------|-----------------|
 | =FvrdBoulon(10)                | 1893      | Conforme        |
