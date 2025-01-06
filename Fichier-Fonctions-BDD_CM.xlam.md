@@ -1,0 +1,24 @@
+Le fichier Fonctions BDD_CM.xlam contient 1 Module. Pour l'ajout de ce fichier comme complément Excel voir [la page d'accueil](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki). 
+
+La liste des fonctions contenue dans ce fichier est listée par module ci-dessous.
+
+## Module BDD_Sections_I
+* Fonction VerifNomSectionI
+* [Fonction Beam](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-Beam)
+* Fonction ALam
+* Fonction hiLam
+* Fonction dLam
+* Fonction AlLam
+* Fonction AgLam
+* Fonction IyLam
+* Fonction IzLam
+* Fonction WelyLam
+* Fonction WplyLam
+* Fonction iyyLam
+* Fonction AvzLam
+* Fonction WelzLam
+* Fonction WplzLam
+* Fonction izzLam
+* Fonction SsLam
+* Fonction ItLam
+* Fonction IwLam
