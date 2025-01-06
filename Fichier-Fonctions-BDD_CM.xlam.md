@@ -1,4 +1,4 @@
-Le fichier Fonctions BDD_CM.xlam contient 1 Module. Pour l'ajout de ce fichier comme complément Excel voir [la page d'accueil](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki). 
+Il s'agit d'une feuille destinée à la création d'une Base De Donnée de la Construction Métallique. Le fichier Fonctions BDD_CM.xlam contient 1 Module. Pour l'ajout de ce fichier comme complément Excel voir [la page d'accueil](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki). 
 
 La liste des fonctions contenue dans ce fichier est listée par module ci-dessous.
 
