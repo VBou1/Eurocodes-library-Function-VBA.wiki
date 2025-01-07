@@ -3,7 +3,7 @@ Il s'agit d'une feuille destinée à la création d'une Base De Donnée de la Co
 La liste des fonctions contenue dans ce fichier est listée par module ci-dessous.
 
 ## Module BDD_Sections_I
-* Fonction VerifNomSectionI
+* [VerifNomSectionI](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-VerifNomSectionI)
 * [Fonction Beam](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-Beam)
 * Fonction ALam
 * Fonction hiLam
