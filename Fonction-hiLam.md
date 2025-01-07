@@ -22,7 +22,7 @@ Function hiLam(h As Double, tf As Double) As Double
 * Pas d'appel de fonctions externes
 
 ## Exemple de fonctionnement
-| Formule                    | Résultat [MPa]     | Commentaire                                                 |
+| Formule                    | Résultat [X]<sup>1</sup>     | Commentaire                                                 |
 |----------------------------|--------------------|-------------------------------------------------------------|
 | =hiLam(200;8,5)            | 183                |   Conforme                                                  |
 
