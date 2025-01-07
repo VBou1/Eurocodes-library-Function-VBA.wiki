@@ -1,4 +1,4 @@
-La fonction "VerifNomSection" retourne le nom de la section entrée au format d’écriture tel qu’écrit dans le catalogue Arcelor si la section est reconnue. Si la section n’est pas reconnue, aucune modification n’est effectuée et le nom renvoyé est le même que celui donné.
+La fonction "VerifNomSectionI" retourne le nom de la section entrée au format d’écriture tel qu’écrit dans le catalogue Arcelor si la section est reconnue. Si la section n’est pas reconnue, aucune modification n’est effectuée et le nom renvoyé est le même que celui donné.
 Cela permet une certaine liberté dans la façon d’écrire le nom des sections.
 
 # Ecriture de la fonction
