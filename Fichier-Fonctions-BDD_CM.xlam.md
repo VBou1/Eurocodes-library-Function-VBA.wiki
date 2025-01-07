@@ -8,7 +8,7 @@ La liste des fonctions contenue dans ce fichier est listée par module ci-dessou
 * [Fonction ALam](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-ALam)
 * [Fonction hiLam](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-hiLam)
 * [Fonction dLam](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-dLam)
-* Fonction AlLam
+* [Fonction AlLam](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-AlLam)
 * Fonction AgLam
 * Fonction IyLam
 * Fonction IzLam
