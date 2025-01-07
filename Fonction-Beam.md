@@ -51,7 +51,7 @@ Function Beam(Nom As String, Caracteristique As String) As Variant
 
 
 ## Appel de fonctions externes
-* Appel de la fonction [VerifNomSection](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-VerifNomSection) du même fichier [Fonction Base de données](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fichier-Fonctions-Base-de-donn%C3%A9es-sections.xlam)
+* Appel de la fonction [VerifNomSection](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-VerifNomSection) du même fichier [BDD_CM.xlam](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fichier-Fonctions-BDD_CM.xlam)
 * Appel de la fonction ALam
 * Appel de la fonction hiLam
 * Appel de la fonction dLam
