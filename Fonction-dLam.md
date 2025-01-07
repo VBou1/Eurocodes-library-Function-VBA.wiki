@@ -28,7 +28,7 @@ Function dLam(h As Double, tf As Double, Optional r As Double = 0) As Double
 * Pas d'appel de fonctions externes
 
 ## Exemple de fonctionnement
-| Formule                    | Résultat [MPa]     | Commentaire                                                 |
+| Formule                    | Résultat [X]<sup>1</sup>     | Commentaire                                                 |
 |----------------------------|--------------------|-------------------------------------------------------------|
 | =dLam(200;8,5;12)          | 159                |   Conforme                                                  |
 
