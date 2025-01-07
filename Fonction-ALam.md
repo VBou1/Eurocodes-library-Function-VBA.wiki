@@ -40,7 +40,7 @@ Function ALam(h As Double, b As Double, tw As Double, tf As Double, Optional r A
 * Pas d'appel de fonctions externes
 
 ## Exemple de fonctionnement
-| Formule                    | Résultat [MPa]     | Commentaire                                                 |
+| Formule                    | Résultat [X]<sup>2</sup>     | Commentaire                                                 |
 |----------------------------|--------------------|-------------------------------------------------------------|
 | =ALam(200;100;5,6;8,5;12)  |  2848              |   Conforme                                                  |
 
