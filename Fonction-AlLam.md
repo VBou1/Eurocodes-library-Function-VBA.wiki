@@ -34,7 +34,7 @@ Function AlLam(h As Double, b As Double, tw As Double, Optional r As Double = 0)
 * Pas d'appel de fonctions externes
 
 ## Exemple de fonctionnement
-| Formule                    | Résultat [MPa]     | Commentaire                                                 |
+| Formule                    | Résultat [m<sup>2</sup>/m]     | Commentaire                                                 |
 |----------------------------|--------------------|-------------------------------------------------------------|
 | =AlLam(200;100;5,6;12)     | 0.768              |   Conforme                                                  |
 
