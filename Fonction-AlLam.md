@@ -1,4 +1,4 @@
-La fonction « AlLam » renvoie la la surface de peinture par unité de longueur en m²/m d'un profil en I doublement symétrique. Les données d'entrées doivent être en [mm]
+La fonction « AlLam » renvoie la surface de peinture par unité de longueur en m²/m d'un profil en I doublement symétrique. Les données d'entrées doivent être en [mm]
 
 Unité du résultat : [m<sup>2</sup>/m]
 
