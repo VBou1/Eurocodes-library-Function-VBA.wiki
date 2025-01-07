@@ -29,10 +29,6 @@ Function ALam(h As Double, b As Double, tw As Double, tf As Double, Optional r A
 La fonction se trouve dans le fichier [BDD_CM.xlam](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fichier-Fonctions-BDD_CM.xlam), module BDD_Sections_I.
 
 # Validation de la fonction
-Les valeurs des résistances ultimes sont comparées avec le tableau 3.1 de l’EC3-1-8.
-
-| Formule          | Résultat | Résultat attendu |
-|------------------|----------|------------------|
-|                  |          |                  |
+La fonction est vérifiée au travers de la vérification de la fonction [Beam](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-Beam)
 
 
