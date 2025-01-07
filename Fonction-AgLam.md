@@ -22,9 +22,9 @@ Function AgLam(Al As Double, A As Double) As Double
 * Pas d'appel de fonctions externes
 
 ## Exemple de fonctionnement
-| Formule                    | Résultat [MPa]     | Commentaire                                                 |
-|----------------------------|--------------------|-------------------------------------------------------------|
-| =AgLam(0,768;2850)         |  34,32             |   Conforme                                                  |
+| Formule                    | Résultat [m<sup>2</sup>/t] | Commentaire                                                 |
+|----------------------------|----------------------------|-------------------------------------------------------------|
+| =AgLam(0,768;2850)         |  34,32                     |   Conforme                                                  |
 
 
 ## Ou trouver la fonction
