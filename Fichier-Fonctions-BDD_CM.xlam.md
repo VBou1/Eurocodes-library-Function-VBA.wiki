@@ -10,7 +10,7 @@ La liste des fonctions contenue dans ce fichier est listée par module ci-dessou
 * [Fonction dLam](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-dLam)
 * [Fonction AlLam](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-AlLam)
 * [Fonction AgLam](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-AgLam)
-* Fonction IyLam
+* [Fonction IyLam](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-IyLam)
 * Fonction IzLam
 * Fonction WelyLam
 * Fonction WplyLam
