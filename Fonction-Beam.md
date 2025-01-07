@@ -74,11 +74,11 @@ Function Beam(Nom As String, Caracteristique As String) As Variant
 
 | Formule                       | Résultat | Commentaire                        |
 |-------------------------------|----------|------------------------------------|
-| "=Beam(""IPE A 120"";""Iy"")" | 2573615  | Inertie selon y en [mm^4]          |
-| "=Beam(""IPE 450"";""G"")"    | 77.6     | Masse par mètre linéaire en [Kg/m] |
-| "=Beam(""HE 200 A"";""h"")"   | 190      | Hauteur h du profil en [mm]        |
-| "=Beam(""hea200"";""h"")"     | 190      | Hauteur h du profil en [mm]        |
-| "=Beam(""HE 360 B"";""A"")"   | 18063    | Section en [mm²]                   |
+| =Beam("IPE A 120";"Iy")       | 2573615  | Inertie selon y en [mm^4]          |
+| =Beam("IPE 450";"G")          | 77.6     | Masse par mètre linéaire en [Kg/m] |
+| =Beam("HE 200 A";"h")         | 190      | Hauteur h du profil en [mm]        |
+| =Beam("hea200";"h")           | 190      | Hauteur h du profil en [mm]        |
+| =Beam("HE 360 B";"A")         | 18063    | Section en [mm²]                   |
 
 
 ## Ou trouver la fonction
