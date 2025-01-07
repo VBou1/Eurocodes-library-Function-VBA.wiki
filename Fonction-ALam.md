@@ -1,6 +1,6 @@
 La fonction « ALam » renvoie la section d'un profil en I doublement symétrique, possédant éventuellement des congés (Laminés). Les unités doivent être homogènes.
 
-Unité du résultat : [X<sup>2</sup>]
+Unité du résultat : [X]<sup>2</sup>
 
 # Ecriture de la fonction
 ```ruby
@@ -22,7 +22,7 @@ Function ALam(h As Double, b As Double, tw As Double, tf As Double, Optional r A
 
 | Arguments possibles                                         | Signification                                     |
 |-------------------------------------------------------------|---------------------------------------------------|
-| Tout nomber                                                 | Epaisseur de l'âme                                |
+| Tout nombre                                                 | Epaisseur de l'âme                                |
 
 ## Argument tf de type Double
 
