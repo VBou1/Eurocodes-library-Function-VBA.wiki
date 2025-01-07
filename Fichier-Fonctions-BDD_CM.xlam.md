@@ -22,3 +22,6 @@ La liste des fonctions contenue dans ce fichier est listée par module ci-dessou
 * Fonction SsLam
 * Fonction ItLam
 * Fonction IwLam
+
+## Module Descr_Fonctions
+Module contenant des procédures qui n’ont normalement jamais besoin d’être exécutés. Ces procédures sans arguments ont permis l’ajout de description des fonctions et des arguments lorsque l’utilisateur tape la fonction dans Excel.
