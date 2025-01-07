@@ -25,9 +25,9 @@ Function Beam(Nom As String, Caracteristique As String) As Variant
 | A                   | Double  | [mm²]  Aire de section                                                                                                               |
 | hi                  | Double  | [mm]   hauteur intérieur entre les ailes                                                                                             |
 | d                   | Double  | [mm]   hauteur de la portion droite d'âme                                                                                            |
-| phi                 | Variant | "[mm]   diamètre de boulon maximal || ou renvoi du texte ""-"" si pas de données"                                                    |
-| pmin                | Variant | "[mm]   entraxe minimal admissible pour de boulon maximal || ou renvoi du texte ""-"" si pas de données"                             |
-| pmax                | Variant | "[mm]   entraxe maximal admissible pour boulon de diamètre maximal || ou renvoi du texte ""-"" si pas de données"                    |
+| phi                 | Variant | [mm]   diamètre de boulon maximal || ou renvoi du texte ""-"" si pas de données"                                                    |
+| pmin                | Variant | [mm]   entraxe minimal admissible pour de boulon maximal || ou renvoi du texte ""-"" si pas de données"                             |
+| pmax                | Variant | [mm]   entraxe maximal admissible pour boulon de diamètre maximal || ou renvoi du texte ""-"" si pas de données"                    |
 | Al                  | Double  | [m²/m] surface à peindre par unité de longueur                                                                                       |
 | Ag                  | Double  | [m²/t] surface à peindre par unité de masse                                                                                          |
 | Iy                  | Double  | [mm4] Inertie de flexion autour de l'axe principal y                                                                                 |
@@ -42,33 +42,50 @@ Function Beam(Nom As String, Caracteristique As String) As Variant
 | Ss                  | Double  | [mm]   longueur d'appui rigide de l'aile                                                                                             |
 | It                  | Double  | [mm4] moment d'inertie de torsion                                                                                                    |
 | Iw                  | Double  | [mm6] moment d'inertie de gauchissement                                                                                              |
-| ClasseFlexS235      | Variant | "Classe d'un profil de nuance S235 sous flexion pure selon son axe principal fort (y) || ou renvoi du texte ""-"" si pas de données" |
-| ClasseFlexS355      | Variant | "Classe d'un profil de nuance S355 sous flexion pure selon son axe principal fort (y) || ou renvoi du texte ""-"" si pas de données" |
-| ClasseFlexS460      | Variant | "Classe d'un profil de nuance S460 sous flexion pure selon son axe principal fort (y) || ou renvoi du texte ""-"" si pas de données" |
-| ClasseCompS235      | Variant | "Classe d'un profil de nuance S235 sous compression pure || ou renvoi du texte ""-"" si pas de données"                              |
-| ClasseCompS355      | Variant | "Classe d'un profil de nuance S355 sous compression pure || ou renvoi du texte ""-"" si pas de données"                              |
-| ClasseCompS460      | Variant | "Classe d'un profil de nuance S460 sous compression pure || ou renvoi du texte ""-"" si pas de données"                              |
+| ClasseFlexS235      | Variant | Classe d'un profil de nuance S235 sous flexion pure selon son axe principal fort (y) || ou renvoi du texte ""-"" si pas de données" |
+| ClasseFlexS355      | Variant | Classe d'un profil de nuance S355 sous flexion pure selon son axe principal fort (y) || ou renvoi du texte ""-"" si pas de données" |
+| ClasseFlexS460      | Variant | Classe d'un profil de nuance S460 sous flexion pure selon son axe principal fort (y) || ou renvoi du texte ""-"" si pas de données" |
+| ClasseCompS235      | Variant | Classe d'un profil de nuance S235 sous compression pure || ou renvoi du texte ""-"" si pas de données"                              |
+| ClasseCompS355      | Variant | Classe d'un profil de nuance S355 sous compression pure || ou renvoi du texte ""-"" si pas de données"                              |
+| ClasseCompS460      | Variant | Classe d'un profil de nuance S460 sous compression pure || ou renvoi du texte ""-"" si pas de données"                              |
 
 
 ## Appel de fonctions externes
 * Appel de la fonction [VerifNomSection](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-VerifNomSection) du même fichier [Fonction Base de données](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fichier-Fonctions-Base-de-donn%C3%A9es-sections.xlam)
+* Appel de la fonction ALam
+* Appel de la fonction hiLam
+* Appel de la fonction dLam
+* Appel de la fonction AlLam
+* Appel de la fonction AgLam
+* Appel de la fonction IyLam
+* Appel de la fonction IzLam
+* Appel de la fonction WelyLam
+* Appel de la fonction WplyLam
+* Appel de la fonction iyyLam
+* Appel de la fonction AvzLam
+* Appel de la fonction WelzLam
+* Appel de la fonction WplzLam
+* Appel de la fonction izzLam
+* Appel de la fonction SsLam
+* Appel de la fonction ItLam
+* Appel de la fonction IwLam
 
 ## Exemple de fonctionnement
 
 | Formule                       | Résultat | Commentaire                        |
 |-------------------------------|----------|------------------------------------|
-| "=Beam(""IPE A 120"";""Iy"")" | 2570000  | Inertie selon y en [mm^4]          |
+| "=Beam(""IPE A 120"";""Iy"")" | 2573615  | Inertie selon y en [mm^4]          |
 | "=Beam(""IPE 450"";""G"")"    | 77.6     | Masse par mètre linéaire en [Kg/m] |
 | "=Beam(""HE 200 A"";""h"")"   | 190      | Hauteur h du profil en [mm]        |
 | "=Beam(""hea200"";""h"")"     | 190      | Hauteur h du profil en [mm]        |
-| "=Beam(""HE 360 B"";""A"")"   | 18060    | Section en [mm²]                   |
+| "=Beam(""HE 360 B"";""A"")"   | 18063    | Section en [mm²]                   |
 
 
 ## Ou trouver la fonction
-La fonction se trouve dans le fichier [Fonctions Base de donnees sections.xlam](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fichier-Fonctions-Base-de-donn%C3%A9es-sections.xlam), module BDD.
+La fonction se trouve dans le fichier [BDD_CM.xlam](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fichier-Fonctions-BDD_CM.xlam), module BDD_Section_I.
 
 # Validation de la fonction
-La vérification ici est une simple lecture des résultats fournis et une comparaison avec les résultats lus sur le catalogue Arcelor de référence (Version 2021).
+La vérification ici est une simple lecture des résultats fournis et une comparaison avec les résultats lus sur le catalogue Arcelor de référence (Version 2021) ou calculs manuels basés sur les formules Arcelor.
 
 | Formule        | Résultat    | Résultat attendu |   | Paramètres utilisés |                |
 |----------------|-------------|------------------|---|---------------------|----------------|
