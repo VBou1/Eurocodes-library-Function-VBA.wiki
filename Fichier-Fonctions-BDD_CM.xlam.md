@@ -6,7 +6,7 @@ La liste des fonctions contenue dans ce fichier est listée par module ci-dessou
 * [VerifNomSectionI](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-VerifNomSectionI)
 * [Fonction Beam](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-Beam)
 * [Fonction ALam](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-ALam)
-* Fonction hiLam
+* [Fonction hiLam](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-hiLam)
 * Fonction dLam
 * Fonction AlLam
 * Fonction AgLam
