@@ -20,7 +20,7 @@ La liste des fonctions contenue dans ce fichier est listée par module ci-dessou
 * [Fonction WplzLam](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-WplzLam)
 * [Fonction izzLam](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-izzLam)
 * [Fonction SsLam](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-SsLam)
-* Fonction ItLam
+* [Fonction ItLam](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-ItLam)
 * Fonction IwLam
 
 ## Module Descr_Fonctions
