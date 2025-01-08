@@ -16,7 +16,7 @@ La liste des fonctions contenue dans ce fichier est listée par module ci-dessou
 * [Fonction WplyLam](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-WplyLam)
 * [Fonction iyyLam](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-iyyLam)
 * [Fonction AvzLam](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-AvzLam)
-* Fonction WelzLam
+* [Fonction WelzLam](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-WelzLam)
 * Fonction WplzLam
 * Fonction izzLam
 * Fonction SsLam
