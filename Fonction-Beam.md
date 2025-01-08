@@ -51,24 +51,24 @@ Function Beam(Nom As String, Caracteristique As String) As Variant
 
 
 ## Appel de fonctions externes
-* Appel de la fonction [VerifNomSection](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-VerifNomSection) du même fichier [BDD_CM.xlam](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fichier-Fonctions-BDD_CM.xlam)
-* Appel de la fonction ALam
-* Appel de la fonction hiLam
-* Appel de la fonction dLam
-* Appel de la fonction AlLam
-* Appel de la fonction AgLam
-* Appel de la fonction IyLam
-* Appel de la fonction IzLam
-* Appel de la fonction WelyLam
-* Appel de la fonction WplyLam
-* Appel de la fonction iyyLam
-* Appel de la fonction AvzLam
-* Appel de la fonction WelzLam
-* Appel de la fonction WplzLam
-* Appel de la fonction izzLam
-* Appel de la fonction SsLam
-* Appel de la fonction ItLam
-* Appel de la fonction IwLam
+* [Fonction VerifNomSection](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-VerifNomSection) 
+* [Fonction ALam](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-ALam)
+* [Fonction hiLam](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-hiLam)
+* [Fonction dLam](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-dLam)
+* [Fonction AlLam](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-AlLam)
+* [Fonction AgLam](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-AgLam)
+* [Fonction IyLam](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-IyLam)
+* [Fonction IzLam](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-IzLam)
+* [Fonction WelyLam](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-WelyLam)
+* [Fonction WplyLam](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-WplyLam)
+* [Fonction iyyLam](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-iyyLam)
+* [Fonction AvzLam](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-AvzLam)
+* [Fonction WelzLam](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-WelzLam)
+* [Fonction WplzLam](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-WplzLam)
+* [Fonction izzLam](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-izzLam)
+* [Fonction SsLam](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-SsLam)
+* [Fonction ItLam](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-ItLam)
+* [Fonction IwLam](https://github.com/VBou1/Eurocodes-library-Function-VBA/wiki/Fonction-IwLam)
 
 ## Exemple de fonctionnement
 
